@@ -13,3 +13,6 @@ https://www.rust-lang.org/learn
 
 ### IPI Userspace-to-Kernel Example
 https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841941/Zynq+UltraScale+MPSoC+-+IPI+Messaging+Example
+
+### Embedded Software Driver Examples
+https://github.com/Xilinx/embeddedsw
