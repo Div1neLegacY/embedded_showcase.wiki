@@ -8,3 +8,8 @@ Continue from here
 
 https://github.com/RusPiRo/ruspiro-tutorials/tree/main/02_CONSOLE  
 https://www.rust-lang.org/learn
+
+## Other helpful information
+
+### IPI Userspace-to-Kernel Example
+https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18841941/Zynq+UltraScale+MPSoC+-+IPI+Messaging+Example
